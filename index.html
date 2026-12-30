@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VISIBLE 2027</title>
+<meta name="claude:search" content="Workbook interactivo en español para cerrar 2026 y planear 2027 con el marco VISIBLE de liderazgo. Se anotan logros, se califican siete capacidades, se arma un mapa de patrocinio y un plan de 90 días, y se copian las respuestas.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{--navy:#111f3d;--gold:#b8965a;--ivory:#fbf8f4;--blush:#f3e4e1;--mauve:#8c4a5f;--line:#e4dad0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--navy);font:300 17px/1.65 Jost,system-ui,sans-serif}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 14px}
+h2{font-size:2rem}h2::after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:12px}
+section{scroll-margin-top:100px;max-width:660px;margin:0 auto;padding:44px 24px}p{margin:0 0 16px}.s{color:#5d6478}
+label{display:block;font-weight:500;margin:18px 0 4px}
+input[type=text],textarea{width:100%;font:inherit;padding:10px 2px;border:0;border-bottom:1px solid #b9ad9f;border-radius:0;background:transparent;color:var(--navy)}
+textarea{min-height:80px;resize:vertical}:focus-visible{outline:2px solid var(--mauve);outline-offset:3px}
+.card{background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold);padding:20px;margin:18px 0}
+button,.btn{font:500 .8rem Jost,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--navy);border-radius:2px;padding:14px 24px;background:var(--navy);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.ghost{background:transparent;color:var(--navy)}
+#bar{position:sticky;top:0;z-index:2;background:var(--ivory);border-bottom:1px solid var(--line);padding:8px 24px 0;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#5d6478}
+#track{height:2px;background:var(--line);margin-top:4px}#fill{height:100%;width:0;background:var(--gold);transition:width .3s}
+nav{display:flex;gap:22px;overflow-x:auto}nav a{flex:none;padding:10px 0;color:var(--navy);text-decoration:none;font-weight:500}
+header{background:var(--navy);color:var(--ivory);padding:44px 24px 52px}
+.head{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:40px}
+.head>div{flex:1 1 300px}header small{color:#d8bd85;letter-spacing:.42em;font-size:.75rem;font-weight:500}
+header h1{font-size:3rem;margin-top:14px}header h1 em{color:#eac7c9;font-weight:500}
+header .btn{background:var(--gold);border-color:var(--gold);color:var(--navy);margin-top:8px}
+.byline{border-left:1px solid var(--gold);padding-left:14px;font-size:.95rem}
+.photo{flex:0 1 320px;margin:0 auto;padding:12px;border:1px solid var(--gold)}.photo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.row{margin:20px 0}.row b{display:flex;justify-content:space-between;gap:8px;font-weight:400}input[type=range]{width:100%;accent-color:var(--mauve)}
+#brechas{background:var(--blush)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{background:transparent;color:var(--navy);border-color:var(--line);padding:10px 14px}.chips button[aria-pressed=true]{background:var(--mauve);border-color:var(--mauve);color:#fff}
+.foto{max-width:900px;margin:0 auto}.foto img{display:block;width:100%}.foto figcaption{background:var(--blush);text-align:center;padding:18px;font:italic 500 1.8rem 'Cormorant Garamond',Georgia,serif}
+#tarjeta{background:var(--navy);color:#fff;text-align:center;padding:34px 22px;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px}#tpal{font:italic 500 2.6rem 'Cormorant Garamond',Georgia,serif;color:#e6cd98;overflow-wrap:anywhere}#salida{margin-top:12px;min-height:200px}
+#movimiento .card{text-align:center;background:var(--blush);padding:36px 22px;border-color:var(--blush);border-top-color:var(--gold)}#movimiento img{width:180px;height:220px;object-fit:cover;border:1px solid var(--gold);padding:8px;margin-bottom:18px}#movimiento h2::after{margin-left:auto;margin-right:auto}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="bar"><span id="pct">0% completado</span><div id="track"><div id="fill"></div></div><nav aria-label="Secciones"><a href="#inicio">Inicio</a><a href="#evidencia">Evidencia</a><a href="#indice">Índice</a><a href="#patrocinio">Patrocinio</a><a href="#intencion">Intención</a><a href="#plan">90 días</a><a href="#movimiento">Únete</a></nav></div>
+<header><div class="head"><div><small>VISIBLE · 2027</small>
+<h1>Que 2027 te encuentre <em>visible</em></h1><p>El desempeño crea credibilidad. La visibilidad crea oportunidad. La influencia crea transformación.</p><p class="byline">Madelin Santana<br>Fundadora del movimiento VISIBLE</p><a class="btn" href="#inicio">Empezar</a></div>
+<div class="photo"><img src="portada.jpg" alt="Madelin Santana sonriendo"></div></div></header>
+
+<section id="inicio"><h2>Antes de empezar</h2><p>Para mujeres líderes que se preparan para ser VP. Reserva 45 a 75 minutos y responde con ejemplos concretos.</p><p class="s">Tus respuestas se guardan solo en este navegador. Al final puedes copiarlas. No escribas datos confidenciales de tu empresa.</p><label for="nombre">Tu nombre</label><input type="text" id="nombre" data-q="Nombre"></section>
+
+<section id="evidencia"><h2>1. Tu evidencia de 2026</h2><p>Un logro que nadie conoce todavía no está trabajando por ti.</p><div id="logros"></div></section>
+
+<figure class="foto"><img src="paraguas.jpg" alt="Madelin Santana en el escenario con un paraguas amarillo"><figcaption>Que te vean.</figcaption></figure>
+<section id="indice"><h2>2. Tu índice de visibilidad</h2><p>Mueve cada control: 1 es rara vez, 5 es de forma constante. 0 significa sin calificar.</p><div id="caps"></div><div class="card" id="brechas" aria-live="polite">Califica las siete capacidades para ver tu índice.</div></section>
+
+<section><h2>3. Lo que dejas atrás</h2>
+<label for="evite">Una conversación que evitaste</label><textarea id="evite" data-q="Conversación que evité"></textarea>
+<label for="creencia">Una creencia que te mantuvo invisible</label><textarea id="creencia" data-q="Creencia que dejo" placeholder="Mi trabajo habla por sí solo…"></textarea>
+<label for="conservar">Lo que sí quieres conservar</label><textarea id="conservar" data-q="Lo que conservo"></textarea></section>
+
+<section id="patrocinio"><h2>4. Tu mapa de patrocinio</h2><p>Quien te patrocina usa su credibilidad para abrirte oportunidades.</p><div id="personas"></div></section>
+
+<section id="intencion"><h2>5. Tu intención 2027</h2><label for="palabra">Tu palabra del año</label><div class="chips" id="chips"></div><input type="text" id="palabra" data-q="Palabra 2027" placeholder="O escribe la tuya" style="margin-top:10px">
+<label for="titular">En diciembre de 2027 quiero que se diga de mí…</label><textarea id="titular" data-q="En diciembre 2027"></textarea>
+<label for="narr">Mi narrativa en una frase</label><textarea id="narr" data-q="Mi narrativa" placeholder="Ayudo a la organización a ___ mediante ___, y lo demuestro con ___."></textarea></section>
+
+<section id="plan"><h2>6. Tus primeros 90 días</h2>
+<label for="ene">Enero: comparte tu evidencia y aspiración con tu jefe</label><textarea id="ene" data-q="Enero" placeholder="Acción y fecha"></textarea>
+<label for="feb">Febrero: tres conversaciones con decisores o aliados</label><textarea id="feb" data-q="Febrero" placeholder="Nombres y fechas"></textarea>
+<label for="mar">Marzo: una recomendación que cruce áreas</label><textarea id="mar" data-q="Marzo" placeholder="Tema, audiencia y fecha"></textarea></section>
+
+<section><h2>7. Tu compromiso</h2><label for="para">En 2027 me haré visible para…</label><input type="text" id="para" data-q="Me haré visible para">
+<div class="card" id="tarjeta"><small>MI 2027 VISIBLE</small><div id="tpal">Tu palabra</div><p id="ttxt"></p></div><p class="s">Toma una captura de tu tarjeta.</p>
+<button type="button" id="copiar">Copiar mis respuestas</button> <button type="button" class="ghost" id="borrar">Borrar todo</button><p id="msg" role="status"></p><textarea id="salida" hidden readonly aria-label="Tus respuestas"></textarea></section>
+
+<section id="movimiento"><div class="card"><img src="movimiento.jpg" alt="Madelin Santana"><h2>Sé parte del movimiento VISIBLE</h2><p>No tienes que hacerte visible sola. Únete a nuestra comunidad en WhatsApp para acompañarnos, compartir avances y abrir puertas entre nosotras.</p><a class="btn" href="https://chat.whatsapp.com/IlkszCACkqPIaE5ri2Bssz" target="_blank" rel="noopener" style="background:#1f5c45;border-color:#1f5c45">Unirme por WhatsApp</a></div></section>
+
+<script>
+const $=i=>document.getElementById(i),KEY='visible2027';
+let h='';for(let i=1;i<=3;i++)h+=`<div class="card"><label for="l${i}">Logro ${i}</label><input type="text" id="l${i}" data-q="Logro ${i}"><label for="i${i}">Impacto en el negocio</label><input type="text" id="i${i}" data-q="Impacto ${i}"><label for="q${i}">¿Quién debería saberlo?</label><input type="text" id="q${i}" data-q="Debe saberlo ${i}"></div>`;$('logros').innerHTML=h;
+const C=['Visibilidad estratégica','Comunicación ejecutiva','Pensamiento sistémico','Confianza','Patrocinio','Capital político ético','Fluidez en IA'];
+$('caps').innerHTML=C.map((c,i)=>`<div class="row"><b><label for="c${i}" style="margin:0">${c}</label><span id="v${i}">0</span></b><input type="range" min="0" max="5" value="0" id="c${i}" data-q="${c} (1-5)"></div>`).join('');
+h='';for(let i=1;i<=3;i++)h+=`<div class="card"><label for="p${i}">Persona ${i}</label><input type="text" id="p${i}" data-q="Persona ${i}"><label for="m${i}">¿Qué le importa?</label><input type="text" id="m${i}" data-q="Le importa ${i}"><label for="a${i}">Próximo paso y fecha</label><input type="text" id="a${i}" data-q="Próximo paso ${i}"></div>`;$('personas').innerHTML=h;
+$('chips').innerHTML=['Influencia','Presencia','Audacia','Alianzas','Claridad'].map(w=>`<button type="button" aria-pressed="false">${w}</button>`).join('');
+const F=[...document.querySelectorAll('[data-q]')];
+function paint(){const done=F.filter(e=>e.type=='range'?+e.value:e.value.trim()).length,p=Math.round(done/F.length*100);$('fill').style.width=p+'%';$('pct').textContent=p+'% completado';
+const r=C.map((c,i)=>{const v=+$('c'+i).value;$('v'+i).textContent=v;return[c,v]});
+if(r.every(x=>x[1])){const s=[...r].sort((a,b)=>a[1]-b[1]);$('brechas').textContent=`Tu índice: ${r.reduce((t,x)=>t+x[1],0)} de 35. Empieza por: ${s[0][0]} y ${s[1][0]}.`}else $('brechas').textContent='Califica las siete capacidades para ver tu índice.';
+$('tpal').textContent=$('palabra').value||'Tu palabra';$('ttxt').textContent=($('nombre').value?$('nombre').value+': ':'')+'me haré visible para '+($('para').value||'…');
+document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.textContent==$('palabra').value))}
+const state=()=>Object.fromEntries(F.map(e=>[e.id,e.value]));
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state()))}catch(e){}paint()}
+function start(d){let s=d&&d.nombre!==undefined?d:null;if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}F.forEach(e=>{if(s&&s[e.id]!==undefined)e.value=s[e.id]});paint()}
+document.addEventListener('input',e=>{if(e.target.dataset.q)save()});
+$('chips').onclick=e=>{if(e.target.tagName=='BUTTON'){$('palabra').value=e.target.textContent;save()}};
+$('copiar').onclick=async()=>{const t='VISIBLE 2027\n\n'+F.filter(e=>e.value&&e.value!=='0').map(e=>e.dataset.q+': '+e.value).join('\n');$('salida').value=t;$('salida').hidden=false;try{await navigator.clipboard.writeText(t);$('msg').textContent='Copiadas. Pégalas en un correo para ti.'}catch(e){$('salida').select();$('msg').textContent='Selecciona el texto de abajo y cópialo.'}};
+let armed=false;$('borrar').onclick=()=>{if(!armed){armed=true;$('borrar').textContent='Toca otra vez para borrar';return}armed=false;$('borrar').textContent='Borrar todo';F.forEach(e=>e.value=e.type=='range'?0:'');$('salida').hidden=true;$('msg').textContent='';save()};
+window.claude?.hot?.snapshot(state);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+</script>
+</body>
+</html>
